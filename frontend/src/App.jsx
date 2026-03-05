@@ -4,6 +4,7 @@ import Chatwindow from "./Chatwindow.jsx";
 import { MyContext } from "./MyContext.jsx";
 import { useState } from "react";
 import { v4 as uuidv4 } from "uuid";
+import Home from "./Login.jsx";
 
 function App() {
   const [prompt, setPrompt] = useState("");
@@ -34,6 +35,7 @@ function App() {
         <>
           <Sidebar />
           <Chatwindow />
+          {/* <Login />      TEST LOGIN AND REGISTER */}
         </>
       </div>
     </MyContext.Provider>

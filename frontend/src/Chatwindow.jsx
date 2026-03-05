@@ -39,12 +39,12 @@ export default function Chatwindow() {
 
     try {
       const response = await fetch("http://localhost:8080/api/chat", options);
+      console.log(response);
       const reply = await response.json();
       // console.log(reply);
       // console.log(reply.error);
       // console.log(reply.reply);
       setReply(reply.reply);
-      ``;
     } catch (error) {
       console.log(error.message);
     }

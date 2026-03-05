@@ -5,6 +5,7 @@ import cors from "cors";
 import mongoose from "mongoose";
 import chatRoute from "./routes/chat.route.js";
 import initData from "./init/init.js";
+import userRoutes from "./routes/user.routes.js";
 
 const app = express();
 const PORT = 8080;
@@ -18,6 +19,7 @@ app.use(express.json());
 // Routes
 app.use("/api", chatRoute);
 app.use("/initdata", initData); // for Initializing Random Data
+app.use("/auth", userRoutes);
 
 //Server Listen
 app.listen(PORT, () => {
