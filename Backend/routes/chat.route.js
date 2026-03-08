@@ -73,12 +73,13 @@ router.post("/chat", async (req, res) => {
     }
 
     // For GenAIAPI
-    // const assistantReply = await getGenAIAPIResponse(message);
+    const assistantReply = await getGenAIAPIResponse(message);
 
     // For OpenAIAPI
-    const assistantReply = await getOpenAIAPIResponse(message);
+    // const assistantReply = await getOpenAIAPIResponse(message);
 
     if (!assistantReply || !assistantReply.trim()) {
+      
       return res.status(500).json({
         error: "AI failed to generate response",
       });
