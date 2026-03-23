@@ -1,7 +1,7 @@
 import { useContext, useEffect, useState } from "react";
-import Chat from "./Chat";
+import Chat from "../../pages/chat/Chat";
 import "./Chatwindow.css";
-import { MyContext } from "./MyContext";
+import { MyContext } from "../../context/MyContext";
 import { RingLoader } from "react-spinners";
 
 export default function Chatwindow() {
@@ -80,6 +80,7 @@ export default function Chatwindow() {
             A<b className="i-letter">I</b>Convik
             <i className="fa-solid fa-angle-down"></i>
           </span>
+
           <div className="=userIconDiv" onClick={handleProfileClick}>
             <span className="userIcon">
               <i className="fa-solid fa-user"></i>

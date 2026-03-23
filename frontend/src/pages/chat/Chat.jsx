@@ -1,6 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import "./Chat.css";
-import { MyContext } from "./MyContext";
+import { MyContext } from "../../context/MyContext";
 
 // Formating Text
 import Markdown from "react-markdown";
@@ -34,7 +34,11 @@ export default function Chat() {
 
   return (
     <>
-      {newChat && <h1>Talk To A<b className="i-letter">I</b>Convik...</h1>}
+      {newChat && (
+        <h1>
+          Talk To A<b className="i-letter">I</b>Convik...
+        </h1>
+      )}
       <div className="chats">
         {prevChats?.slice(0, -1).map((chat, idx) => (
           <div

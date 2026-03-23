@@ -1,8 +1,8 @@
 import "./Sidebar.css";
 import { useContext, useEffect } from "react";
-import { MyContext } from "./MyContext";
+import { MyContext } from "../../context/MyContext.jsx";
 import { v4 as uuidv4 } from "uuid";
-import logo from "./assets/AIConvik.logo.png";
+import logo from "../../assets/AIConvik.logo.png";
 
 export default function Sidebar() {
   const {

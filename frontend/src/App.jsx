@@ -1,10 +1,10 @@
-import "./App.css";
-import Sidebar from "./Sidebar.jsx";
-import Chatwindow from "./Chatwindow.jsx";
-import { MyContext } from "./MyContext.jsx";
+import "../src/styles/App.css";
+import Sidebar from "./components/sidebar/Sidebar.jsx";
+import Chatwindow from "./components/chatWindow/Chatwindow.jsx";
+import { MyContext } from "./context/MyContext.jsx";
 import { useState } from "react";
 import { v4 as uuidv4 } from "uuid";
-import Home from "./Login.jsx";
+import LandingPage from "./pages/Landing/LandingPage.jsx";
 
 function App() {
   const [prompt, setPrompt] = useState("");
@@ -33,11 +33,12 @@ function App() {
     <MyContext.Provider value={providerValues}>
       <div className="app">
         <>
-          <Sidebar />
-          <Chatwindow />
+          {/* <Sidebar />
+          <Chatwindow /> */}
           {/* <Login />      TEST LOGIN AND REGISTER */}
         </>
       </div>
+          <LandingPage />
     </MyContext.Provider>
   );
 }
