@@ -1,73 +1,171 @@
-# AIConvIK 🤖💬
+# 🤖 AIConvik
 
-AIConvIK is a MERN-based AI chat application that allows users to communicate with an AI model through a clean and user-friendly interface.
+AIConvik is a full-stack AI chatbot web application that lets users interact with multiple AI models through a modern chat interface. It features conversation history, thread management, user authentication, and a clean responsive UI.
 
----
-
-## 🔗 Live Demo
-
-👉 Deployed Link:  
-https://aiconvik-frontend.onrender.com/
+> **Note**
+>
+> The project currently uses **Google Gemini 2.5 Flash** because the **OpenAI API quota has been exhausted**. The OpenAI integration is already implemented and can be enabled again by adding a valid API key.
 
 ---
 
-## 🧠 AI Model Used
+## 🌐 Live Demo
 
-- **ChatGPT 4o-mini**
-- Used for generating AI responses in real time
-- Lightweight, fast, and cost-efficient model
+**Frontend:** https://aiconvik-frontend.onrender.com/
 
----
-
-## 🚀 Features
-
-- 💬 Real-time AI chat interface  
-- 🔐 Secure backend with environment variables  
-- 🌐 REST API based communication  
-- 🧩 Clean project structure (frontend & backend separated)
+**Backend API:** https://aiconvik.onrender.com/
 
 ---
 
-## 🛠️ Tech Stack
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+
+![Home Page](./screenshots/home.png)
+
+
+---
+
+### 💬 Chat Interface
+
+
+![Chat Page](./screenshots/chat.png)
+
+
+---
+
+## ✨ Features
+
+- 🤖 AI Chat Interface
+- 💬 Conversation History
+- 🧵 Thread Management
+- 🌙 Clean Modern Interface
+
+---
+
+## 🛠 Tech Stack
 
 ### Frontend
-- React.js
+
+- React
 - Vite
-- JavaScript
-- HTML & CSS
+- Context API
+- CSS
+- React Router
+- Axios
 
 ### Backend
+
 - Node.js
 - Express.js
-- OpenAI API
-- MongoDB 
+- MongoDB
+- Mongoose
+
+### AI Models
+
+- ChatGPT 4o-mini _(Integrated)_
+- Gemini 2.5 Flash _(Currently Active)_
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
-AIConvIK/
+```
+AIConvik
+├── Backend
+│   ├── controllers
+│   ├── db
+│   ├── init
+│   ├── middlewares
+│   ├── models
+│   ├── routes
+│   ├── services
+│   ├── utils
+│   ├── app.js
+│   └── server.js
 │
-├── frontend/ # React frontend
+├── frontend
+│   ├── public
+│   ├── src
+│   │   ├── assets
+│   │   ├── components
+│   │   ├── context
+│   │   ├── pages
+│   │   └── styles
+│   └── vite.config.js
 │
-├── backend/ # Node + Express backend
-│ ├── routes/
-│ ├── models/
-| ├── utils/ # OpenAI setup
-│ ├── .env # Environment variables (ignored in git)
-│
-├── .gitignore
 └── README.md
+```
 
+---
+
+# 🚀 Getting Started
+
+## Clone Repository
+
+```bash
+git clone https://github.com/Sushrutg-1/AIConvik.git
+
+cd AIConvik
+```
 
 ---
 
-## ⚙️ How It Works 
+## Backend Setup
 
-1. User types a message in the frontend chat UI  
-2. Frontend sends the message to backend API  
-3. Backend sends the prompt to OpenAI (ChatGPT 4o-mini)  
-4. AI generates a response  
-5. Response is sent back and shown to the user  
+```bash
+cd Backend
+
+npm install
+```
+
+Create a `.env` file inside the Backend folder.
+
+```env
+PORT=8080
+
+MONGODB_URI=your_mongodb_connection_string
+
+OPENAI_API_KEY=your_openai_api_key
+
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Start the backend:
+
+```bash
+npm start
+```
 
 ---
+
+## Frontend Setup
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 📦 API Status
+
+| Provider         | Status         |
+| ---------------- | -------------- |
+| ChatGPT 4o-mini  | ✅ Implemented |
+| Gemini 2.5 Flash | ✅ Active      |
+
+> Currently, responses are generated using **Gemini 2.5 Flash** because the OpenAI API quota has been exceeded.
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Sushrut Gondane**
+
+---
+
+⭐ If you found this project helpful, consider giving it a star.
